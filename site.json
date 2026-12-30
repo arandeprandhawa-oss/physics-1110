@@ -1,0 +1,25 @@
+{
+    "title": "Physics_1110",
+    "layout": "tabs",
+    "zoom": 100,
+    "index": "pages/index.html",
+    "url": "https://arandeprandhawa-oss.github.io/physics-1110/",
+    "tabs": [
+        {
+            "label": "Physics_1110",
+            "file": "pages/index.html"
+        },
+        {
+            "label": "1.1–1.4, 1.6, 3.1–3.3 Units and Motion",
+            "file": "pages/1.1-1.4, 1.6, 3.1-3.3 Units and Straight-Line Motion.html"
+        },
+        {
+            "label": "2.1–2.4 Vectors",
+            "file": "pages/2.1-2.4 Vectors.html"
+        },
+        {
+            "label": "3.4–3.6 Constant Acceleration and Free Fall",
+            "file": "pages/3.4-3.6 Constant Acceleration and Free Fall.html"
+        }
+    ]
+}
